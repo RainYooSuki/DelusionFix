@@ -2,8 +2,36 @@
 
 *Formerly **DelusionFix**. The v1.x packages below keep their old names.*
 
-> [!NOTE]
-> **Delusion 2.0 Experimental 2** is available as a [prerelease](https://github.com/DelusionalWizard/Delusion/releases/tag/v2.0.0-experimental.2). It adds cancellable shader preparation, selective cache reuse, native controls and controller remapping, mod management, 13 UI languages, XeSS frame generation, Ray Reconstruction, and experimental RT improvements. See the [Experimental 2 guide and credits](https://github.com/DelusionalWizard/Delusion/tree/experimental). The stable v1.7.2 download and its instructions remain below.
+## Delusion 2.0 Experimental 3 RC1
+
+**[Download Delusion.zip for Windows x64](https://github.com/DelusionalWizard/Delusion/releases/download/v2.0.0-experimental.3.rc.1/Delusion.zip)** · [RC1 release notes and checksums](https://github.com/DelusionalWizard/Delusion/releases/tag/v2.0.0-experimental.3.rc.1) · [Stable v1.7.2](https://github.com/DelusionalWizard/Delusion/releases/tag/v1.7.2)
+
+**Please test Hybrid UM.** It is off by default. This optional memory mode keeps eligible buffers in GPU memory and avoids some extra copies between RAM and VRAM. We want to know whether it improves driving smoothness on your PC.
+
+### Install RC1
+
+1. Close the game and launcher. Download **Delusion.zip**. The source archives are for developers.
+2. Right-click the ZIP, choose **Extract All…** and pick a **new, empty folder**. Keep the old installation until you have checked your saves.
+3. Open the extracted **Delusion** folder and double-click **Delusion.exe**. Select the game folder containing **game_scarlett_master.exe**. You supply the game files.
+4. In **Setup**, click **Install** beside each item marked **Needed**. **Microsoft DirectStorage** is optional. If you use DLSS, install the NVIDIA DLSS option too.
+5. Upgrading? In **Saves & caches**, tick the items you want, click **Copy in from a folder…**, select your old Delusion folder, then click **Copy into this install**.
+
+### Test Hybrid UM on the same route
+
+1. Use **Delusion.exe** for both runs. Turn frame generation **Off** and keep the same save, resolution, upscaler and graphics settings. Drive the route once to warm the cache.
+2. In **Graphics → Advanced**, use the arrows beside **Hybrid UM** to select **Off**. Click **Save** (or **Save and continue** on first setup), then **Play**. Drive your route and quit normally.
+3. Before the next launch, copy `logs/play.log` and `logs/frames.csv` from your RC1 folder into a separate folder named **UM Off**.
+4. Change **Hybrid UM** to **On**, save, press **Play** and repeat the route. Save the new logs in **UM On**. To revert, switch it off, save and relaunch.
+5. [Report your results](https://github.com/DelusionalWizard/Delusion/issues) with GPU, driver, RAM, VRAM, DirectStorage status, FPS, stutters and any visual issues. Redact personal paths from logs before posting.
+
+The separate **driving-test.cmd** preset changes several settings and requires NVIDIA DLSS. Use the normal launcher for the off/on comparison above.
+
+**Known issues** include multi-second stalls under memory pressure, pink glass, intermittent blocky shadows and bright hair. Streamed texture detail can drop temporarily when the VRAM guard activates. [Full RC1 guide and credits](https://github.com/DelusionalWizard/Delusion/blob/v2.0.0-experimental.3.rc.1/README.md)
+
+---
+
+## Stable DelusionFix v1.7.2
+
 
 Community bug-fix patches, 8 GB low-VRAM optimizations, and a standalone GPU launch fixer for **larp** (GPL-3.0-or-later).
 
